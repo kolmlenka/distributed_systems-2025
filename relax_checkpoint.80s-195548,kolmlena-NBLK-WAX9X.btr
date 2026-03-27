@@ -1,0 +1,13 @@
+
+relax_checkpoint:195548 terminated with signal 11 at PC=73055efa07c1 SP=7ffc229d8148.  Backtrace:
+/lib/x86_64-linux-gnu/libc.so.6(+0x1a07c1)[0x73055efa07c1]
+/home/kolmlena/ompi-ulfm/lib/libopen-pal.so.80(+0xcc0ec)[0x73055f1ae0ec]
+/home/kolmlena/ompi-ulfm/lib/libmpi.so.40(mca_pml_ob1_send_request_start_prepare+0x7e)[0x73055f49d2ae]
+/home/kolmlena/ompi-ulfm/lib/libmpi.so.40(+0x28aad5)[0x73055f48aad5]
+/home/kolmlena/ompi-ulfm/lib/libmpi.so.40(mca_pml_ob1_send+0x2a3)[0x73055f48c8e3]
+/home/kolmlena/ompi-ulfm/lib/libmpi.so.40(MPI_Send+0x183)[0x73055f2dbc43]
+./relax_checkpoint(+0x2113)[0x633156eb7113]
+./relax_checkpoint(+0x1695)[0x633156eb6695]
+/lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x73055ee29d90]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x73055ee29e40]
+./relax_checkpoint(+0x13a5)[0x633156eb63a5]

@@ -1,0 +1,8 @@
+
+relax_checkpoint:195906 terminated with signal 11 at PC=71fd1ccdc7f4 SP=7ffe01c25200.  Backtrace:
+/home/kolmlena/ompi-ulfm/lib/libmpi.so.40(PMPI_Sendrecv+0x6a4)[0x71fd1ccdc7f4]
+./relax_checkpoint(+0x202e)[0x60220016702e]
+./relax_checkpoint(+0x1675)[0x602200166675]
+/lib/x86_64-linux-gnu/libc.so.6(+0x29d90)[0x71fd1c829d90]
+/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x80)[0x71fd1c829e40]
+./relax_checkpoint(+0x1385)[0x602200166385]
